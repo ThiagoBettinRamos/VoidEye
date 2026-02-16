@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VoidGaze", "VoidGaze.csproj", "{0D8F5980-5FC7-8A85-73D1-59F99B444DE6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0D8F5980-5FC7-8A85-73D1-59F99B444DE6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0D8F5980-5FC7-8A85-73D1-59F99B444DE6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0D8F5980-5FC7-8A85-73D1-59F99B444DE6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0D8F5980-5FC7-8A85-73D1-59F99B444DE6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B98B7C9C-2102-4593-ABC4-C62417FC18D0}
+	EndGlobalSection
+EndGlobal

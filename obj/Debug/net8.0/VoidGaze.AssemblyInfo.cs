@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("VoidGaze")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5c3cc177e95c3cef2e16e91080a3e9b2030609c0")]
 [assembly: System.Reflection.AssemblyProductAttribute("VoidGaze")]
 [assembly: System.Reflection.AssemblyTitleAttribute("VoidGaze")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

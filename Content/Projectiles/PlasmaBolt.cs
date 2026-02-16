@@ -3,7 +3,7 @@ using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-namespace VelKozMod.Content.Projectiles
+namespace VoidGaze.Content.Projectiles
 {
     public class PlasmaBolt : ModProjectile
     {

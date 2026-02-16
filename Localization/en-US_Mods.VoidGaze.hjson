@@ -2,7 +2,7 @@
 
 Items: {
 	VoidBlade: {
-		DisplayName: "Void Blade"
+		DisplayName: Void Blade
 		Tooltip:
 			'''
 			Template of an item
@@ -10,4 +10,17 @@ Items: {
 			It's snowing on Mt.Fuji
 			'''
 	}
+
+	OlhoDistorcido: {
+		DisplayName: Olho Distorcido
+		Tooltip: ""
+	}
+}
+
+NPCs.OlharDoVazio.DisplayName: Olhar Do Vazio
+
+Projectiles: {
+	LifeformDisintegrationRay.DisplayName: Lifeform Disintegration Ray
+	PlasmaBolt.DisplayName: Plasma Bolt
+	VoidRift.DisplayName: Void Rift
 }

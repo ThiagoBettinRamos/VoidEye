@@ -1,4 +1,4 @@
 author = SeuNome
 version = 1.0
 displayName = O Olhar do Vazio
-name = VelkozMod
+name = VoidGaze

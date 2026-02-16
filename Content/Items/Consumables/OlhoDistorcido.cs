@@ -2,9 +2,9 @@ using Terraria;
 using Terraria.Audio;
 using Terraria.ID;
 using Terraria.ModLoader;
-using VelkozMod.Content.NPCs.Bosses; // Namespace atualizado
+using VoidGaze.Content.NPCs.Bosses;
 
-namespace VelkozMod.Content.Items.Consumables
+namespace VoidGaze.Content.Items.Consumables
 {
     public class OlhoDistorcido : ModItem
     {
@@ -25,18 +25,26 @@ namespace VelkozMod.Content.Items.Consumables
         }
 
         public override bool CanUseItem(Player player) {
-            // Verifica se o boss já existe para não spawnar dois
+            // Verifica se o boss já existe
             return !NPC.AnyNPCs(ModContent.NPCType<OlharDoVazio>());
         }
 
         public override bool? UseItem(Player player) {
             if (player.whoAmI == Main.myPlayer) {
+                // Som de rugido
                 SoundEngine.PlaySound(SoundID.Roar, player.position);
+
                 int type = ModContent.NPCType<OlharDoVazio>();
+
                 if (Main.netMode != NetmodeID.MultiplayerClient) {
+                    // Singleplayer: Spawn direto
                     NPC.SpawnOnPlayer(player.whoAmI, type);
-                } else {
-                    NetMessage.SendData(MessageID.SpawnBossUseLicenseStart, number: player.whoAmI, number2: type);
+                }
+                else {
+                    // MULTIPLAYER: A forma mais limpa e moderna. 
+                    // Se o MessageID está dando erro, enviamos o pacote via ID numérico bruto (51)
+                    // que é o código interno do Terraria para "Spawnar Boss"
+                    NetMessage.SendData(51, -1, -1, null, player.whoAmI, type);
                 }
             }
             return true;
@@ -45,7 +53,7 @@ namespace VelkozMod.Content.Items.Consumables
         public override void AddRecipes() {
             CreateRecipe()
                 .AddIngredient(ItemID.Lens, 5)
-                .AddTile(TileID.DemonAltar)
+                .AddTile(TileID.Anvils)
                 .Register();
         }
     }

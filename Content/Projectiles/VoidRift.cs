@@ -2,7 +2,7 @@ using Microsoft.Xna.Framework;
 using Terraria;
 using Terraria.ModLoader;
 
-namespace VelKozMod.Content.Projectiles
+namespace VoidGaze.Content.Projectiles
 {
     public class VoidRift : ModProjectile
     {
